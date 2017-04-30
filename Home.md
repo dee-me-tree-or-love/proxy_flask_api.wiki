@@ -1,4 +1,4 @@
 # Welcome 
 to the proxy_flask_api wiki!
 
-see the [`Capabilities` page](Capabilities) for the available API methods``
+see the [`Capabilities`](Capabilities) page for the available API methods``
