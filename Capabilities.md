@@ -1,7 +1,7 @@
-# /
+# GET: /
 hello | welcome page of the API gateway
   
-# /events
+# GET: /events
 displays the 25 most recent events published on Facebook by the Proxy community page  
 *example of data*  
 ```json
@@ -27,3 +27,6 @@ displays the 25 most recent events published on Facebook by the Proxy community 
     }
 ]
 ```
+## GET: /events/<limit:int>
+This API method allows to retrieve a specified amount of last events from the page.   
+The format of the response is identical to `/events`.  
