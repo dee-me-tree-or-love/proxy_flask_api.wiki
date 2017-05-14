@@ -30,3 +30,6 @@ displays the 25 most recent events published on Facebook by the Proxy community 
 ## GET: /events/<limit:int>
 This API method allows to retrieve a specified amount of last events from the page.   
 The format of the response is identical to `/events`.  
+
+## GET: /img/random
+This route returns a random proxy picture.  
